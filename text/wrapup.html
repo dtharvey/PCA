@@ -10,16 +10,15 @@ We used a data set with 205 samples arrayed in three dimensions—which we
 described as a data cloud—and located PC1, PC2, and PC3 by rotating the
 data cloud until we identified three mutually perpendicular axes that
 seemed to account for most of the variability in the samples. Although
-we described the process as a reduction in dimensionality in which we
+we described the process as a reduction in dimensionalit—in which we
 reduced the data set’s shape from a three-dimensional ellipsoid, to a
-two-dimensional ellipse, and to a one-dimensional line, we did not show
+two-dimensional ellipse, and to a one-dimensional line—we did not show
 that this is indeed what happens. The figure on the upper right
 illustrates how this works. The data cloud begins as an ellipsoid in
-three dimensions and the first principal component axis. The figure on
-the lower right shows that the data cloud becomes a two-dimensional
-ellipse when the data cloud is projected onto the two-dimensional plane
-that is perpendicular to PC1. This is the meaning of reducing
-dimensionality.</p>
+three dimensions. The figure on the lower right shows that the data
+cloud becomes a two-dimensional ellipse when the data cloud is projected
+onto the two-dimensional plane that is perpendicular to PC1. This is the
+meaning of reducing dimensionality.</p>
 </div>
 <div id="is-this-really-how-a-principal-component-analysis-is-accomplished" class="section level4">
 <h4>Is This Really How a Principal Component Analysis is
@@ -37,15 +36,15 @@ Principal Components Analysis (PCA). R package version 0.3.4</a></p>
 </div>
 <div id="loadings-there-is-more-to-pca-than-scores" class="section level4">
 <h4>Loadings (there is more to PCA than scores)</h4>
-<p>Each sample’s set of scores show the sample’s location on each of the
-principal component axes. Scores are important because they help
-determine the number of principal component axes to keep (see LearnPCA).
-To fully model the original data, we also have to know the location of
-the principal component axes relative to the original axes. These are
-given by the angles between the axes; the cosines of these angles are
-called the loadings). Although not considered in this learning module,
-loadings are obtained from the same mathematical algorithm that gives
-the scores; see LearnPCA for more information on loadings.</p>
+<p>Each sample’s scores show its location on each of the principal
+component axes. Scores are important because they help determine the
+number of principal component axes to keep (see LearnPCA). To fully
+model the original data, we also have to know the location of the
+principal component axes relative to the original axes. These are given
+by the angles between the axes; the cosines of these angles are called
+the loadings. Although not considered in this learning module, loadings
+are obtained from the same mathematical algorithm that gives the scores;
+see LearnPCA for more information on loadings.</p>
 </div>
 <div id="additional-resources" class="section level4">
 <h4>Additional Resources</h4>
